@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-11-30T12:40:00.981Z",
+  "recorded_at": "2026-11-30T12:50:00.168Z",
   "base": "https://pro-api.coinmarketcap.com/public-api",
   "keyless": true,
   "get_price": {
@@ -8,19 +8,19 @@
     "symbol": "BTC",
     "slug": "bitcoin",
     "cmc_rank": 1,
-    "price": 59323.44742631959,
-    "volume_24h": 25003746818.131245,
-    "volume_change_24h": 74.164146830252,
-    "percent_change_1h": -0.407953708643,
-    "percent_change_24h": 1.046088471576,
-    "percent_change_7d": -3.145997610234,
-    "percent_change_30d": -23.515089457039,
-    "percent_change_60d": -29.271558414929,
-    "percent_change_90d": -23.742017869644,
-    "market_cap": 1193464666064.1406,
-    "fully_diluted_market_cap": 1245792395952.71,
-    "market_cap_dominance": 58.4829,
-    "last_updated": "2026-11-30T12:39:05.000Z"
+    "price": 59393.11531943754,
+    "volume_24h": 24966823502.275986,
+    "volume_change_24h": 72.216017003208,
+    "percent_change_1h": -0.296163019599,
+    "percent_change_24h": 0.91829877231,
+    "percent_change_7d": -2.768608692977,
+    "percent_change_30d": -23.271689026048,
+    "percent_change_60d": -29.125243137862,
+    "percent_change_90d": -23.86248533944,
+    "market_cap": 1194866239512.7954,
+    "fully_diluted_market_cap": 1247255421708.19,
+    "market_cap_dominance": 58.5419,
+    "last_updated": "2026-11-30T12:49:05.000Z"
   },
   "fear_greed": {
     "value": 9,
@@ -36,7 +36,7 @@
       "rank": 1,
       "is_active": true,
       "first_historical_data": "2010-07-13T00:05:00.000Z",
-      "last_historical_data": "2026-11-30T12:35:00.000Z"
+      "last_historical_data": "2026-11-30T12:45:00.000Z"
     },
     {
       "id": 38552,
@@ -46,17 +46,17 @@
       "rank": 3457,
       "is_active": true,
       "first_historical_data": "2025-09-29T23:30:00.000Z",
-      "last_historical_data": "2026-11-30T12:35:00.000Z"
+      "last_historical_data": "2026-11-30T12:45:00.000Z"
     },
     {
       "id": 38692,
       "name": "Bitcoin Second Chance",
       "symbol": "BTC",
       "slug": "bitcoin-second-chance",
-      "rank": 3581,
+      "rank": 3582,
       "is_active": true,
       "first_historical_data": "2025-10-13T11:10:00.000Z",
-      "last_historical_data": "2026-11-30T12:35:00.000Z"
+      "last_historical_data": "2026-11-30T12:45:00.000Z"
     },
     {
       "id": 38133,
@@ -66,7 +66,7 @@
       "rank": 3600,
       "is_active": true,
       "first_historical_data": "2025-08-18T11:25:00.000Z",
-      "last_historical_data": "2026-11-30T12:35:00.000Z"
+      "last_historical_data": "2026-11-30T12:45:00.000Z"
     },
     {
       "id": 42691,
@@ -76,37 +76,37 @@
       "rank": 3874,
       "is_active": true,
       "first_historical_data": "2026-10-28T09:35:00.000Z",
-      "last_historical_data": "2026-11-30T12:35:00.000Z"
+      "last_historical_data": "2026-11-30T12:45:00.000Z"
     },
     {
       "id": 38601,
       "name": "Bitcoin X (tokenxoff.xyz)",
       "symbol": "BTC",
       "slug": "bitcoin-x-tokenxoff-xyz",
-      "rank": 7047,
+      "rank": 7052,
       "is_active": true,
       "first_historical_data": "2025-10-07T08:00:00.000Z",
-      "last_historical_data": "2026-11-30T12:35:00.000Z"
+      "last_historical_data": "2026-11-30T12:45:00.000Z"
     },
     {
       "id": 38650,
       "name": "Bitcoin Inu (tokeninu.xyz)",
       "symbol": "BTC",
       "slug": "bitcoin-inu-tokeninu-xyz",
-      "rank": 7059,
+      "rank": 7063,
       "is_active": true,
       "first_historical_data": "2025-10-10T07:50:00.000Z",
-      "last_historical_data": "2026-11-30T12:35:00.000Z"
+      "last_historical_data": "2026-11-30T12:45:00.000Z"
     },
     {
       "id": 39579,
       "name": "Bitcoin Gold AI",
       "symbol": "BTC",
       "slug": "bitcoin-gold-ai",
-      "rank": 7202,
+      "rank": 7204,
       "is_active": true,
       "first_historical_data": "2026-02-16T07:10:00.000Z",
-      "last_historical_data": "2026-11-30T12:35:00.000Z"
+      "last_historical_data": "2026-11-30T12:45:00.000Z"
     },
     {
       "id": 39556,
@@ -116,7 +116,7 @@
       "rank": 7791,
       "is_active": true,
       "first_historical_data": "2026-01-29T07:50:00.000Z",
-      "last_historical_data": "2026-11-30T12:35:00.000Z"
+      "last_historical_data": "2026-11-30T12:45:00.000Z"
     },
     {
       "id": 30938,
@@ -170,16 +170,16 @@
     }
   ],
   "market_overview": {
-    "total_market_cap": 2040149632187.4783,
-    "total_volume_24h": 58326465989.68,
-    "altcoin_market_cap": 846480668898.4974,
-    "altcoin_volume_24h": 33228808598.319458,
-    "defi_volume_24h": 9614703891.433325,
-    "defi_market_cap": 60362189340.937675,
-    "stablecoin_volume_24h": 58923332860.55032,
-    "stablecoin_market_cap": 266445024316.04767,
-    "derivatives_volume_24h": 604373707040.0765,
-    "last_updated": "2026-11-30T12:38:59.999Z"
+    "total_market_cap": 2041044052997.794,
+    "total_volume_24h": 58274035092.76,
+    "altcoin_market_cap": 846700655362.5261,
+    "altcoin_volume_24h": 33149249082.035805,
+    "defi_volume_24h": 9663649790.916111,
+    "defi_market_cap": 60329500513.00799,
+    "stablecoin_volume_24h": 58857478501.91005,
+    "stablecoin_market_cap": 266449144959.80582,
+    "derivatives_volume_24h": 606502575252.1072,
+    "last_updated": "2026-11-30T12:47:59.999Z"
   },
   "top_gainers_losers": {
     "gainers": [
@@ -189,19 +189,19 @@
         "symbol": "EVAA",
         "slug": "evaa-protocol",
         "cmc_rank": 226,
-        "price": 10.976704944915245,
-        "volume_24h": 597159637.1495483,
-        "volume_change_24h": 364.841484547347,
-        "percent_change_1h": 4.18131020924,
-        "percent_change_24h": 302.465364693318,
-        "percent_change_7d": 226.479277667785,
-        "percent_change_30d": 749.678566610377,
-        "percent_change_60d": 1562.614772844233,
-        "percent_change_90d": 1416.409973381964,
-        "market_cap": 195981799.11511767,
-        "fully_diluted_market_cap": 548835247.25,
+        "price": 11.255704191952232,
+        "volume_24h": 600443251.0313376,
+        "volume_change_24h": 359.023850132283,
+        "percent_change_1h": 5.868324840697,
+        "percent_change_24h": 311.605486719999,
+        "percent_change_7d": 239.956809285662,
+        "percent_change_30d": 761.017050855175,
+        "percent_change_60d": 1604.551024073371,
+        "percent_change_90d": 1451.717621481792,
+        "market_cap": 200963145.94556162,
+        "fully_diluted_market_cap": 562785209.6,
         "market_cap_dominance": 0,
-        "last_updated": "2026-11-30T12:40:18.106Z"
+        "last_updated": "2026-11-30T12:50:18.038Z"
       },
       {
         "id": 38341,
@@ -209,19 +209,19 @@
         "symbol": "RAIN",
         "slug": "rain",
         "cmc_rank": 205,
-        "price": 0.0028254836704127537,
-        "volume_24h": 16827048.011589564,
-        "volume_change_24h": 48.554458323285,
-        "percent_change_1h": -6.729960323314,
-        "percent_change_24h": 41.371259482739,
-        "percent_change_7d": -10.101525773249,
-        "percent_change_30d": -53.981969658033,
-        "percent_change_60d": -76.791901359366,
-        "percent_change_90d": -83.012984229042,
-        "market_cap": 2018552705.2820077,
-        "fully_diluted_market_cap": 3227845483.08,
+        "price": 0.0029397946459027804,
+        "volume_24h": 16800634.434590694,
+        "volume_change_24h": 47.018920944715,
+        "percent_change_1h": -3.272270416257,
+        "percent_change_24h": 45.029938772028,
+        "percent_change_7d": -6.469453635935,
+        "percent_change_30d": -52.066921226173,
+        "percent_change_60d": -75.843498933992,
+        "percent_change_90d": -82.344192027196,
+        "market_cap": 2100217565.4385383,
+        "fully_diluted_market_cap": 3358434864.92,
         "market_cap_dominance": 0,
-        "last_updated": "2026-11-30T12:40:18.244Z"
+        "last_updated": "2026-11-30T12:50:18.152Z"
       },
       {
         "id": 5488,
@@ -229,19 +229,19 @@
         "symbol": "JST",
         "slug": "just",
         "cmc_rank": 48,
-        "price": 0.15984857230750332,
-        "volume_24h": 32044446.12702728,
-        "volume_change_24h": 60.41569917495,
-        "percent_change_1h": 0.742570486903,
-        "percent_change_24h": 7.856655597602,
-        "percent_change_7d": 8.762161681647,
-        "percent_change_30d": 16.14224841521,
-        "percent_change_60d": 19.566070335516,
-        "percent_change_90d": 60.763899020352,
-        "market_cap": 1281669032.523988,
-        "fully_diluted_market_cap": 1582500865.84,
+        "price": 0.15972408767510785,
+        "volume_24h": 32483496.694579124,
+        "volume_change_24h": 62.639378267295,
+        "percent_change_1h": 0.554946889029,
+        "percent_change_24h": 7.782008360859,
+        "percent_change_7d": 8.774339480782,
+        "percent_change_30d": 16.105090543324,
+        "percent_change_60d": 19.609824041889,
+        "percent_change_90d": 60.631507508856,
+        "market_cap": 1280670912.2651503,
+        "fully_diluted_market_cap": 1581268467.98,
         "market_cap_dominance": 0.0628,
-        "last_updated": "2026-11-30T12:40:18.291Z"
+        "last_updated": "2026-11-30T12:50:18.187Z"
       }
     ],
     "losers": [
@@ -251,19 +251,19 @@
         "symbol": "WLFI",
         "slug": "world-liberty-financial-wlfi",
         "cmc_rank": 83,
-        "price": 0.013304365340504424,
-        "volume_24h": 246674813.3451635,
-        "volume_change_24h": -39.611559826049,
-        "percent_change_1h": -1.611824742528,
-        "percent_change_24h": -19.82559716423,
-        "percent_change_7d": -69.007235850614,
-        "percent_change_30d": -73.526869259,
-        "percent_change_60d": -75.98737182002,
-        "percent_change_90d": -76.597948845183,
-        "market_cap": 421256141.48911583,
-        "fully_diluted_market_cap": 1330436534.05,
-        "market_cap_dominance": 0.0206,
-        "last_updated": "2026-11-30T12:40:18.183Z"
+        "price": 0.013242462078719024,
+        "volume_24h": 247541992.10415813,
+        "volume_change_24h": -38.962929568528,
+        "percent_change_1h": -2.475556021781,
+        "percent_change_24h": -19.979858821568,
+        "percent_change_7d": -69.143900686632,
+        "percent_change_30d": -73.626769157801,
+        "percent_change_60d": -76.126271286563,
+        "percent_change_90d": -76.724239562004,
+        "market_cap": 419296098.41017854,
+        "fully_diluted_market_cap": 1324246207.87,
+        "market_cap_dominance": 0.0205,
+        "last_updated": "2026-11-30T12:50:18.091Z"
       },
       {
         "id": 38482,
@@ -271,19 +271,19 @@
         "symbol": "FF",
         "slug": "falcon-finance-ff",
         "cmc_rank": 94,
-        "price": 0.08303988261080882,
-        "volume_24h": 6807826.256778704,
-        "volume_change_24h": 20.01284041523,
-        "percent_change_1h": -1.69646567074,
-        "percent_change_24h": -15.032096165666,
-        "percent_change_7d": -18.203569730659,
-        "percent_change_30d": -9.382974084391,
-        "percent_change_60d": -33.617717092448,
-        "percent_change_90d": -1.104058877221,
-        "market_cap": 294468650.29928493,
-        "fully_diluted_market_cap": 830398826.11,
+        "price": 0.08298260723799555,
+        "volume_24h": 6831503.587128849,
+        "volume_change_24h": 20.32409239113,
+        "percent_change_1h": -1.651190012288,
+        "percent_change_24h": -15.107687939468,
+        "percent_change_7d": -18.201937465222,
+        "percent_change_30d": -9.261952216478,
+        "percent_change_60d": -33.618178972504,
+        "percent_change_90d": -1.464566651411,
+        "market_cap": 294265545.4634224,
+        "fully_diluted_market_cap": 829826072.38,
         "market_cap_dominance": 0.0144,
-        "last_updated": "2026-11-30T12:40:18.089Z"
+        "last_updated": "2026-11-30T12:50:18.022Z"
       },
       {
         "id": 38828,
@@ -291,19 +291,19 @@
         "symbol": "KITE",
         "slug": "kite",
         "cmc_rank": 89,
-        "price": 0.12076612285555907,
-        "volume_24h": 22680436.547287405,
-        "volume_change_24h": 38.268650444014,
-        "percent_change_1h": -0.507317642731,
-        "percent_change_24h": -11.442393513443,
-        "percent_change_7d": -12.956803765926,
-        "percent_change_30d": 8.712242132294,
-        "percent_change_60d": -20.233969297185,
-        "percent_change_90d": 0.479055886735,
-        "market_cap": 347453362.9533586,
-        "fully_diluted_market_cap": 1207661228.56,
+        "price": 0.12041317379596231,
+        "volume_24h": 22706395.00705716,
+        "volume_change_24h": 38.581633831055,
+        "percent_change_1h": -0.749071727015,
+        "percent_change_24h": -11.570644568433,
+        "percent_change_7d": -13.092175660917,
+        "percent_change_30d": 8.376012683317,
+        "percent_change_60d": -20.748515831647,
+        "percent_change_90d": 0.199848305427,
+        "market_cap": 346437901.54076695,
+        "fully_diluted_market_cap": 1204131737.96,
         "market_cap_dominance": 0.017,
-        "last_updated": "2026-11-30T12:40:18.221Z"
+        "last_updated": "2026-11-30T12:50:18.130Z"
       }
     ],
     "source": "sorted-listings+derived-topup"

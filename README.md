@@ -180,6 +180,17 @@ Vercel, source-only. See `vercel.json` (rewrites `/` and `/(.*)` to
 https://cmc-agent-tools.vercel.app — `/health` 200,
 `/api/quote?symbol=BTC` without payment → 402 with `PAYMENT-REQUIRED`.
 
+Known platform quirk (2026-11-30): `GET /` on the deployment returns 500
+`FUNCTION_INVOCATION_FAILED`, while `/health`, `/api/quote` and
+`/api/index` all work. The same failure exists on the sibling
+arc-x402-api deployment (same Vercel shape, plain JS), and local
+probes show the Express app handles every URL shape without throwing —
+the crash is in Vercel's root-path invocation, not the app. Four
+deployment variants were tried (two rewrite shapes, `/(.+)` +
+static `index.html`, single rewrite); the failure is identical in all
+of them, so it is reported here rather than worked around with a hack.
+`/health` and `/api/quote` are the verified routes.
+
 ## License
 
 MIT

@@ -55,7 +55,10 @@ export function createApp(cmc: CmcClient = new CmcClient()): Express {
     });
 
   // ---- Free routes ----
-  app.get("/", (_req, res) => {
+  // Note: Vercel rewrites every path to /api/index, so a request can also
+  // arrive here with the rewritten path /api/index — serve the descriptor
+  // for that path too.
+  const descriptor = (_req: express.Request, res: express.Response) => {
     res.json({
       name: "cmc-agent-tools",
       chain: "Arc Testnet (eip155:5042002)",
@@ -72,7 +75,9 @@ export function createApp(cmc: CmcClient = new CmcClient()): Express {
       mcp: "stdio server (src/mcp.ts) — see README",
       docs: "https://github.com/XirGabby/cmc-agent-tools",
     });
-  });
+  };
+  app.get("/", descriptor);
+  app.get("/api/index", descriptor);
 
   app.get("/health", (_req, res) =>
     res.json({ ok: true, chain: "arcTestnet" }),

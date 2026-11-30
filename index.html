@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>cmc-agent-tools — live CoinMarketCap data for agents</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 640px; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; }
+  code { background: #f0f0f0; padding: 0.1em 0.4em; border-radius: 4px; }
+  pre { background: #f0f0f0; padding: 1rem; border-radius: 8px; overflow-x: auto; }
+</style>
+</head>
+<body>
+<h1>cmc-agent-tools</h1>
+<p>Live CoinMarketCap market data for LLM agents — an MCP server plus a
+pay-per-call x402 micro-API. Built for the Build with CMC API Hackathon,
+Round 2 (AI Agents track).</p>
+<h2>x402 endpoint</h2>
+<p><code>GET /api/quote?symbol=BTC</code> — a live price quote for
+$0.005 in test USDC on Arc Testnet (Circle Gateway). No payment returns
+HTTP 402 with the payment terms.</p>
+<h2>Free routes</h2>
+<ul>
+  <li><code>GET /health</code> — <code>{"ok": true, "chain": "arcTestnet"}</code></li>
+  <li><code>GET /api/quote?symbol=BTC</code> — paid, see above</li>
+</ul>
+<h2>MCP tools</h2>
+<p><code>get_price</code>, <code>top_gainers_losers</code>,
+<code>fear_greed</code>, <code>token_search</code>,
+<code>market_overview</code> — stdio server, see the repo.</p>
+<p><a href="https://github.com/XirGabby/cmc-agent-tools">github.com/XirGabby/cmc-agent-tools</a></p>
+</body>
+</html>
